@@ -9,6 +9,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/natalia-bezerra-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://medium.com/@b1z3rr4"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 
 </div>
 
@@ -21,10 +22,6 @@
 - 👩🏽‍🏫 Fui **instrutora de front-end no Estartando Devs**, mentorando projetos finais de quem estava entrando na área
 - 📜 Certificação **Meta React Native Developer**
 - 🧭 Caminhando para **tech lead**: gosto de destravar o time tanto quanto de escrever código
-
-### 🔭 No que estou trabalhando agora
-
-> **GuardaCursos** (em breve 👀): um simulador de computador e celular para pessoas idosas aprenderem praticando, sem medo de "estragar" nada.
 
 ### 🛠️ Ferramentas do dia a dia
 
