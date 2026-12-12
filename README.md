@@ -20,8 +20,6 @@
 - 🎬 **Engenheira de software pleno na Globo**, construindo os sistemas que apoiam a produção de dramaturgia
 - ⚛️ ~4 anos de **front-end**: web e mobile com React, React Native e TypeScript, sempre com um pé na base de engenharia (arquitetura, testes, code review)
 - 👩🏽‍🏫 Fui **instrutora de front-end no Estartando Devs**, mentorando projetos finais de quem estava entrando na área
-- 📜 Certificação **Meta React Native Developer**
-- 🧭 Caminhando para **tech lead**: gosto de destravar o time tanto quanto de escrever código
 
 ### 🛠️ Ferramentas do dia a dia
 
