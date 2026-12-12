@@ -1,4 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3A3A3A&height=200&section=header&text=Natália%20Bezerra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheira%20de%20Software%20·%20Front-end&descAlignY=60&descSize=20" />
 
 <div align="center">
 
@@ -36,4 +35,3 @@
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3A3A3A&height=110&section=footer" />
