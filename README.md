@@ -1,9 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Natália%20Bezerra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheira%20de%20Software%20·%20Front-end&descAlignY=60&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3A3A3A&height=200&section=header&text=Natália%20Bezerra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheira%20de%20Software%20·%20Front-end&descAlignY=60&descSize=20" />
 
 <div align="center">
 
 <a href="https://github.com/b1z3rr4">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=B04DFF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%C3%A1%C3%A1!+Sinta-se+em+casa+%F0%9F%8F%A0;React+%C2%B7+React+Native+%C2%B7+TypeScript;Vou+ali+passar+um+caf%C3%A9zinho+%E2%98%95" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=9E9E9E&center=true&vCenter=true&width=600&lines=Ol%C3%A1%C3%A1%C3%A1!+Sinta-se+em+casa+%F0%9F%8F%A0;React+%C2%B7+React+Native+%C2%B7+TypeScript;Vou+ali+passar+um+caf%C3%A9zinho+%E2%98%95" alt="typing" />
 </a>
 
 <br/>
@@ -36,4 +36,4 @@
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3A3A3A&height=110&section=footer" />
