@@ -2,7 +2,10 @@
 <div align="center">
 
 <a href="https://github.com/b1z3rr4">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=9E9E9E&center=true&vCenter=true&width=600&lines=Ol%C3%A1%C3%A1%C3%A1!+Sinta-se+em+casa+%F0%9F%8F%A0;React+%C2%B7+React+Native+%C2%B7+TypeScript;Vou+ali+passar+um+caf%C3%A9zinho+%E2%98%95" alt="typing" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%C3%A1%C3%A1!+Sinta-se+em+casa+%F0%9F%8F%A0;React+%C2%B7+React+Native+%C2%B7+TypeScript;Vou+ali+passar+um+caf%C3%A9zinho+%E2%98%95" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=000000&center=true&vCenter=true&width=600&lines=Ol%C3%A1%C3%A1%C3%A1!+Sinta-se+em+casa+%F0%9F%8F%A0;React+%C2%B7+React+Native+%C2%B7+TypeScript;Vou+ali+passar+um+caf%C3%A9zinho+%E2%98%95" alt="typing" />
+  </picture>
 </a>
 
 <br/>
