@@ -1,58 +1,44 @@
-## Olááá! Seja bem-vindo(a) 😁, me chamo Natália, sinta-se em casa 🏠, viu... 😎
-### Bom, vou ali passar um cafézinho ☕, mas você pode dar umas voltas por aí 👀, qualquer coisa só dar um grito 🗣
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Natália%20Bezerra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheira%20de%20Software%20·%20Front-end&descAlignY=60&descSize=20" />
 
+<div align="center">
 
- <div>
-<!--   <picture>
-   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=b1z3rr4&hide_progress=false" />
-  </picture>
-  <picture>
-   <img src="https://github-readme-stats.vercel.app/api?username=b1z3rr4&show_icons=true&theme=transparent" />
-  </picture> -->
- </div>
+<a href="https://github.com/b1z3rr4">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=B04DFF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%C3%A1%C3%A1!+Sinta-se+em+casa+%F0%9F%8F%A0;Fa%C3%A7o+interface+que+gente+de+verdade+usa;React+%C2%B7+React+Native+%C2%B7+TypeScript;Vou+ali+passar+um+caf%C3%A9zinho+%E2%98%95" alt="typing" />
+</a>
 
-<br>
-<!-- <div style="display: inline_block">
- <img align="center" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="logo html5"/>
- <img align="center" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="logo css3"/>
- <img align="center" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="logo javascript"/>
- <img align="center" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="logo nodejs"/>
- <img align="center" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="logo mysql"/>
- <img align="center" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="logo python"/>
- <img align="center" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="logo php"/>
- <img align="center" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="logo react"/>
- <img align="center" src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="logo sqlite"/>
- <img align="center" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="logo mongodb"/>
- <img align="center" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="logo amazon"/>
- <img align="center" src="https://img.shields.io/badge/sequelize-323330?style=for-the-badge&logo=sequelize&logoColor=blue" alt="logo sequelize"/>
- <img align="center" src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="logo express"/>
- <img align="center" src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="logo sass"/>
- <img align="center" src="https://img.shields.io/badge/json%20web%20tokens-323330?style=for-the-badge&logo=json-web-tokens&logoColor=pink" alt="logo jwt"/>
- <img align="center" src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" alt="logo prisma"/>
- <img align="center" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="logo react native"/>
-</div> -->
-  
-  ##
+<br/>
 
- <div>
-<!--   <picture>
-   <img src="https://github-readme-stats.vercel.app/api/pin/?username=b1z3rr4&repo=audioapp" />
-  </picture>
-  <picture>
-   <img src="https://github-readme-stats.vercel.app/api/pin/?username=b1z3rr4&repo=itruck" />
-  </picture> -->
- </div>
-<div style="display: inline_block">
-  <a href="https://www.linkedin.com/in/natalia-bezerra-437575229/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"></a>
+<a href="https://www.linkedin.com/in/natalia-bezerra-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
 </div>
-  
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---
+
+### 👩🏽‍💻 Quem sou eu
+
+- 🎬 **Engenheira de software pleno na Globo**, construindo os sistemas que apoiam a produção de dramaturgia
+- ⚛️ ~4 anos de **front-end**: web e mobile com React, React Native e TypeScript, sempre com um pé na base de engenharia (arquitetura, testes, code review)
+- 👩🏽‍🏫 Fui **instrutora de front-end no Estartando Devs**, mentorando projetos finais de quem estava entrando na área
+- 📜 Certificação **Meta React Native Developer**
+- 🧭 Caminhando para **tech lead**: gosto de destravar o time tanto quanto de escrever código
+
+### 🔭 No que estou trabalhando agora
+
+> **GuardaCursos** (em breve 👀): um simulador de computador e celular para pessoas idosas aprenderem praticando, sem medo de "estragar" nada.
+
+### 🛠️ Ferramentas do dia a dia
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,sass,nodejs,bun,postgres,mongodb,git,github,vscode&perline=13" alt="stack" />
+</p>
+
+### 🐍 Minhas contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b1z3rr4/b1z3rr4/output/github-snake-dark.svg" />
+    <img alt="cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/b1z3rr4/b1z3rr4/output/github-snake.svg" />
+  </picture>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=110&section=footer" />
